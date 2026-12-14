@@ -10,11 +10,11 @@ import {
 import './styles/imageGallery.css';
 
 // Import local images
-import img1 from './assets/images/826A6524 (1).jpg';
-import img2 from './assets/images/826A6641.jpg';
-import img3 from './assets/images/dc1.jpg';
-import img4 from './assets/images/dc2.jpg';
-import img5 from './assets/images/826A6500.jpg';
+import img1 from './assets/images/101.jpg';
+import img2 from './assets/images/102.png';
+import img3 from './assets/images/103.jpg';
+import img4 from './assets/images/104.png';
+import img5 from './assets/images/101.jpg';
 
 const galleryImages = [
   { src: img1, title: "Modern Office Space", category: "Workspace" },
