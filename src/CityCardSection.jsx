@@ -1,10 +1,10 @@
 import React from 'react';
 import './styles/cityCardSection.css';
 
-import delhiImg from './assets/images/101.jpg';
-import hyderabadImg from './assets/images/102.png';
-import gurgaonImg from './assets/images/103.jpg';
-import noidaImg from './assets/images/104.png';
+import delhiImg from './assets/images/delhi.png';
+import hyderabadImg from './assets/images//hyderabad.png';
+import gurgaonImg from './assets/images/gurugram.png';
+import noidaImg from './assets/images/cabin-range.jpg';
 
 const cityData = [
   { name: 'Delhi', image: delhiImg, link: 'https://www.altfcoworking.com/coworking-space/delhi/' },

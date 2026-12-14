@@ -1,19 +1,36 @@
-import React, { useEffect, useState } from 'react';
+import React, { useRef, useEffect, useState } from 'react';
 import './styles/heroSection.css';
-import heroBg from './assets/images/101.jpg';
 
 const HeroSection = () => {
+  const videoRef = useRef(null);
+  const [isVideoLoaded, setIsVideoLoaded] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.playbackRate = 0.5;
+      videoRef.current.addEventListener('loadeddata', () => {
+        setIsVideoLoaded(true);
+      });
+    }
     setTimeout(() => setIsVisible(true), 500);
   }, []);
 
   return (
     <section className="hero-section">
-      {/* Background Image */}
+      {/* Background Video */}
       <div className="video-container">
-        <img src={heroBg} alt="Director Cabin workspace" className="bg-video loaded" />
+        <video
+          ref={videoRef}
+          className={`bg-video ${isVideoLoaded ? 'loaded' : ''}`}
+          autoPlay
+          muted
+          loop
+          playsInline
+        >
+          <source src={require('./assets/images/director_cabin.mp4')} type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
         <div className="video-overlay" />
       </div>
 
